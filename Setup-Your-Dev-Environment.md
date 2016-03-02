@@ -1,5 +1,4 @@
 # Install the tools
-
 + Install latest version of ArmA3 
 + Install latest version of ArmA3 tools
 + Make sure you can run a P-Drive
@@ -7,7 +6,6 @@
 + Install [Sourcetree](https://www.sourcetreeapp.com/) or similar software & clone the git
 
 # Setup the P-Drive and the hardlinks
-
 + Mount the P-Drive and create a folder "pr"
 + Create a folder "pr" in your A3 mainfolder
 + Open your console as admin and create the two following hardlinks:
