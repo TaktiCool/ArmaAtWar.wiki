@@ -6,8 +6,8 @@
 + Install [Sourcetree](https://www.sourcetreeapp.com/) or similar software & clone the git
 
 # Setup the P-Drive and the hardlinks
-+ Mount the P-Drive and create a folder "pr"
-+ Create a folder "pr" in your A3 mainfolder
++ Mount the P-Drive and create a folder named "pr"
++ Create a folder named "pr" in your A3 mainfolder
 + Open your console as admin and create the two following hardlinks:
     ## Win 7/Vista
     `mklink /D "[YOUR ARMA3 MAINFOLDER]\pr\PRA3\" "[PRA3 PROJECT FOLDER]"`
