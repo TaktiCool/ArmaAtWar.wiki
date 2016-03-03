@@ -10,7 +10,6 @@ Systems that serve to supply the basic interaction and game mechanics for a miss
 > A simple, dynamically generated, and easily customizable advance and secure gamemode. Each objective should spawn randomly at a predesignated list of potential locations to increase replay-ability. Ideally placing these potential locations should be simple for an end-user, as creating new missions for new maps will be a high priority among community members.
 
 > Also I should reiterate. We should only have a single mission for each ArmA map, and the mission should expand across the ENTIRE playable area. Advance and secure has the excellent side-effect of concentrating combat regardless of the map size, and we have tested this extensively. Therefor... ideally we should only create one mission per map, since our missions should be highly re-playable, dynamic, and concentrated regardless of player number.
-***
 
 **_2. Advanced object interaction._**
 
@@ -28,6 +27,17 @@ Systems that serve to supply the basic interaction and game mechanics for a miss
 > * APC/AAV/RECON: 5 tickets
 > * Tank or IFV: 10 tickets
 > * Jet or attack helicopter: 10 tickets
+
+**_4. Vehicle spawn system._**
+
+> All vehicles should have specific respawn times on death and in some cases delayed respawn times from round start. 
+
+> Close Air Support Aircraft - 20 minutes delayed spawn from round start, and 20 minutes respawn on death
+> Heavy Armored Vehicles - 20 minutes delayed spawn from round start, and 15 minutes respawn on death
+> Light Armored Vehicles - 20 minutes respawn on death
+> Logistic Aircraft - 10 minutes respawn on death
+> Light Vehicles (armed) - 10 minutes respawn on death
+> Light Vehicles (unarmed) - 5 minutes respawn on death
 
 **Player Management Features:**
 These are systems that power player interaction, player management, and team management. Many of these systems and features are purposefully different from comparable Project Reality systems, so be sure to keep an eye out for differences.
