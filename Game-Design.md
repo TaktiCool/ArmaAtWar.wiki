@@ -76,3 +76,6 @@ Features that have more finely tuned game-play impacts, and need to be carefully
 > * Crewman: can operate all primary positions for heavy armored vehicles.
 
 > ! Heavy armored vehicle requirements: gunner positions require a manned driver position to operate.
+
+**_2. Logistical management and request system._**
+
