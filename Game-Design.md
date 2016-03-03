@@ -118,3 +118,13 @@ Features that have more finely tuned game-play impacts, and need to be carefully
 > * Field Refuel Crate (requestable from Primary Base & Forward Outpost, 3x per 30 minutes) - Allows a single vehicle to be completely refueled once.
 
 **_2. Forward deployment system._**
+
+Since ArmA is a large place, and since we plan on using the entirety of each map for our mission, a basic system which allows vehicles and personnel to rapidly deploy to forward outposts is essential.
+
+Forward deployment allows any player to teleport from a _Primary Base_ to a _Forward Outpost_, and/or a _Forward Outpost_ to a _Rally Point_. Officers and crewmen are able to teleport an entire vehicle (and all its containing supplies) that they are operating (as long as it is not an aircraft) from a _Primary Base_ to a _Forward Outpost_ (but not from a forward outpost to a rally point.)
+
+Additionally, forward deployment does not allow players to teleport BACK from a rally point to a forward outpost, or from a forward outpost to a primary base. Once a player and/or vehicle has been deployed to a forward deployment point, they will be unable to deploy in the opposite direction to return from the base which they deployed from.
+
+For example if a tank deploys from primary base to a forward outpost, in order to return to a primary base the vehicle will be forced to return manually. If a player deploys from a forward outpost to a rally point, in order to return to the primary outpost they will be forced to return manually.
+
+Players can deploy to a forward deploy point from anywhere within a 100 meter radius of their primary base, or anywhere from a 50 meter radius of a forward outpost. Once the forward deployment option has been selected, a confirmation dialogue should appear to confirm the player is not deploying by accident (since once deployed... the player will not be allowed to return the same way.)
