@@ -32,12 +32,12 @@ Systems that serve to supply the basic interaction and game mechanics for a miss
 
 > All vehicles should have specific respawn times on death and in some cases delayed respawn times from round start. 
 
-* Close Air Support Aircraft - 20 minutes delayed spawn from round start, and 20 minutes respawn on death
-* Heavy Armored Vehicles - 20 minutes delayed spawn from round start, and 15 minutes respawn on death
-* Light Armored Vehicles - 20 minutes respawn on death
-* Logistic Aircraft - 10 minutes respawn on death
-* Light Vehicles (armed) - 10 minutes respawn on death
-* Light Vehicles (unarmed) - 5 minutes respawn on death
+> * Close Air Support Aircraft - 20 minutes delayed spawn from round start, and 20 minutes respawn on death
+> * Heavy Armored Vehicles - 20 minutes delayed spawn from round start, and 15 minutes respawn on death
+> * Light Armored Vehicles - 20 minutes respawn on death
+> * Logistic Aircraft - 10 minutes respawn on death
+> * Light Vehicles (armed) - 10 minutes respawn on death
+> * Light Vehicles (unarmed) - 5 minutes respawn on death
 
 **Player Management Features:**
 These are systems that power player interaction, player management, and team management. Many of these systems and features are purposefully different from comparable Project Reality systems, so be sure to keep an eye out for differences.
