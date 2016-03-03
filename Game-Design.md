@@ -117,7 +117,7 @@ Features that have more finely tuned game-play impacts, and need to be carefully
 > * Field Rearm Crate (requestable from Primary Base & Forward Outpost, 3x per 30 minutes) - Allows a single vehicle to be completely rearmed once.
 > * Field Refuel Crate (requestable from Primary Base & Forward Outpost, 3x per 30 minutes) - Allows a single vehicle to be completely refueled once.
 
-**_2. Forward deployment system._**
+**_3. Forward deployment system._**
 
 > Since ArmA is a large place, and since we plan on using the entirety of each map for our mission, a basic system which allows vehicles and personnel to rapidly deploy to forward outposts is essential.
 
@@ -129,4 +129,17 @@ Features that have more finely tuned game-play impacts, and need to be carefully
 
 > Players can deploy to a forward deploy point from anywhere within a 100 meter radius of their primary base, or anywhere from a 50 meter radius of a forward outpost. Once the forward deployment option has been selected, a confirmation dialogue should appear to confirm the player is not deploying by accident (since once deployed... the player will not be allowed to return the same way.)
 
-This system can be used to move supplies, vehicles, and personnel to the front lines, and will make Forward Operating Bases a much larger priority for each team to deploy and defend.
+> This system can be used to move supplies, vehicles, and personnel to the front lines, and will make Forward Operating Bases a much larger priority for each team to deploy and defend.
+
+**Balancing Fixes:**
+Aspects of ArmA that are unbalanced, broken, or need fixing to help make Project Reality style game-play more comfortable for existing players. These are things that may be fundamental issues, and as such may be hard to fix, redesign, or rebalance. However only items that we feel are unavoidably problematic are listed here, so they are no less important to try and fix.
+
+**_2. Aircraft targeting systems._**
+
+Currently all guided missiles have an overly simplistic targeting system which makes their usage considerably overpowered and unrealistic. While this isn't as large an issue with ground combat, its a much larger issue with air combat, specifically with air to ground combat. 
+
+Aircraft are currently able to fly over an area, and have a targeting computer automatically detect and engage any hostile ground vehicle simply by repeatedly pressing the "next target" key. This allows aircraft to destroy any ground target, regardless of cover, countermeasures, concealment, or any other factors, making their use exceedingly unbalancing. Even while unarmed, the air to ground radar is unrealistically powerful in revealing enemy locations.
+
+Hopefully our team can find a way to considerably decrease the effectiveness of air to ground guided weapons... by removing the "auto detection" radar entirely, forcing air to ground guided weapons to be guided manually, or by decreasing the detection range and direction by a considerable amount.
+
+Until these things are done, air assets in Project Reality: ArmA 3 will need to be severely restricted in either availability or armament.
