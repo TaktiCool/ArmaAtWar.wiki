@@ -139,6 +139,8 @@ Features that have more finely tuned game-play impacts, and need to be carefully
 
 > Players can deploy to a forward deploy point from anywhere within a 100 meter radius of their primary base, or anywhere from a 50 meter radius of a forward outpost. Once the forward deployment option has been selected, a confirmation dialogue should appear to confirm the player is not deploying by accident (since once deployed... the player will not be allowed to return the same way.)
 
+> Additionally, only members of the same squad can deploy the a squad's rally point from a forward outpost.
+
 > This system can be used to move supplies, vehicles, and personnel to the front lines, and will make Forward Operating Bases a much larger priority for each team to deploy and defend.
 
 **Balancing Fixes:**
