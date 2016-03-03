@@ -23,10 +23,15 @@ Systems that serve to supply the basic interaction and game mechanics for a miss
 > A system for tracking, managing, and enforcing team ticket penalties. This system should also manage team victory.
 
 > Infantry: 1 ticket
+
 > Jeep or truck: 2 tickets
+
 > Transport helicopter: 5 tickets
+
 > APC/AAV/RECON: 5 tickets
+
 > Tank or IFV: 10 tickets
+
 > Jet or attack helicopter: 10 tickets
 
 **Player Management Features:**
@@ -57,12 +62,17 @@ These are systems that power player interaction, player management, and team man
 > Players are only allowed to rearm or change classes once every five minutes for basic classes, once every 10 minutes for advanced classes, and once every 15 minutes for specialized classes.
 
 > **Kit team/squad limitations**
+
 > All recon/sniper kits are limited to one each for a team of less than 25 players, and two each for a team of above 25 players, and require a squad of at least two to request.
+
 > All HAT/AA/Engineer kits are limited to four each for a team of less than 25 players, and two each for a team of above 25 players, and require a squad of at least four to request.
+
 > All LAT/HMG/AR/Marksman/Grenadier/Specialist kits are unlimited, but require a squad of at least three to request.
 
 > Officer kit requires the player to be a squad leader, and requires a squad of at least two to request.
+
 > Pilot/Crewman kit requires the player to simply be in a squad.
+
 > All Medic/Rifleman kits have no requirements, and can be requested on demand.
 
 **Advanced Features:**
@@ -73,7 +83,9 @@ Features that have more finely tuned game-play impacts, and need to be carefully
 > This system restricts vehicles from being operated by any class other than their respective pilot/crew classes. The following lists all available vehicle classes, and the respective vehicles which can be controlled. Following this list, is a list of all vehicles which have specialized requirements for certain positions, and what those requirements are.
 
 > Combat pilot: can pilot all combat aircraft.
+
 > Logistical Pilot: can pilot all logistical aircraft.
+
 > Logistical Crew Chief: can man all logistical aircraft weapon platforms.
 
 > Crewman: can operate all primary positions for heavy armored vehicles.
