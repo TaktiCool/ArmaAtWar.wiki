@@ -70,10 +70,10 @@ Features that have more finely tuned game-play impacts, and need to be carefully
 
 > This system restricts vehicles from being operated by any class other than their respective pilot/crew classes. The following lists all available vehicle classes, and the respective vehicles which can be controlled. Following this list, is a list of all vehicles which have specialized requirements for certain positions, and what those requirements are.
 
-Combat pilot: can pilot all combat aircraft.
-Logistical Pilot: can pilot all logistical aircraft.
-Logistical Crew Chief: can man all logistical aircraft weapon platforms.
+> Combat pilot: can pilot all combat aircraft.
+> Logistical Pilot: can pilot all logistical aircraft.
+> Logistical Crew Chief: can man all logistical aircraft weapon platforms.
 
-Crewman: can operate all primary positions for heavy armored vehicles.
+> Crewman: can operate all primary positions for heavy armored vehicles.
 
-Heavy armored vehicle requirements: gunner positions require a manned driver position to operate.
+> Heavy armored vehicle requirements: gunner positions require a manned driver position to operate.
