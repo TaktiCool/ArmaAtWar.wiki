@@ -59,7 +59,6 @@ These are systems that power player interaction, player management, and team man
 > * All recon/sniper kits are limited to one each for a team of less than 25 players, and two each for a team of above 25 players, and require a squad of at least two to request.
 > * All HAT/AA/Engineer kits are limited to four each for a team of less than 25 players, and two each for a team of above 25 players, and require a squad of at least four to request.
 > * All LAT/HMG/AR/Marksman/Grenadier/Specialist kits are unlimited, but require a squad of at least three to request.
-
 > * Officer kit requires the player to be a squad leader, and requires a squad of at least two to request.
 > * Pilot/Crewman kit requires the player to simply be in a squad.
 > * All Medic/Rifleman kits have no requirements, and can be requested on demand.
