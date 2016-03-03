@@ -49,7 +49,9 @@ These are systems that power player interaction, player management, and team man
 > This system should (as all our other systems) be exceedingly simple, but also entirely independent from other systems. The role management/request menus is ONLY activatable from the following areas, and will ONLY make the corresponding kits available for players to request/rearm from.
 
 > _Primary base_ - all basic, advanced, and specialized kits (everything below... plus pilot, crewman, recon/sniper, and diver classes)
+
 > _Forward outposts_ - basic & advanced infantry kits only (everything below... plus engineer, anti personnel, heavy anti tank, anti air, marksman and heavy machine gunner classes)
+
 > _Rally points_ - basic infantry kits only (only officer, rifleman, medic, automatic rifleman, grenadier, specialist, and light anti tank classes)
 
 > Players are only allowed to rearm or change classes once every five minutes for basic classes, once every 10 minutes for advanced classes, and once every 15 minutes for specialized classes.
