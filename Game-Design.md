@@ -128,3 +128,5 @@ Features that have more finely tuned game-play impacts, and need to be carefully
 > For example if a tank deploys from primary base to a forward outpost, in order to return to a primary base the vehicle will be forced to return manually. If a player deploys from a forward outpost to a rally point, in order to return to the primary outpost they will be forced to return manually.
 
 > Players can deploy to a forward deploy point from anywhere within a 100 meter radius of their primary base, or anywhere from a 50 meter radius of a forward outpost. Once the forward deployment option has been selected, a confirmation dialogue should appear to confirm the player is not deploying by accident (since once deployed... the player will not be allowed to return the same way.)
+
+This system can be used to move supplies, vehicles, and personnel to the front lines, and will make Forward Operating Bases a much larger priority for each team to deploy and defend.
