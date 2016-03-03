@@ -22,17 +22,12 @@ Systems that serve to supply the basic interaction and game mechanics for a miss
 
 > A system for tracking, managing, and enforcing team ticket penalties. This system should also manage team victory.
 
-> Infantry: 1 ticket
-
-> Jeep or truck: 2 tickets
-
-> Transport helicopter: 5 tickets
-
-> APC/AAV/RECON: 5 tickets
-
-> Tank or IFV: 10 tickets
-
-> Jet or attack helicopter: 10 tickets
+* > Infantry: 1 ticket
+* > Jeep or truck: 2 tickets
+* > Transport helicopter: 5 tickets
+* > APC/AAV/RECON: 5 tickets
+* > Tank or IFV: 10 tickets
+* > Jet or attack helicopter: 10 tickets
 
 **Player Management Features:**
 These are systems that power player interaction, player management, and team management. Many of these systems and features are purposefully different from comparable Project Reality systems, so be sure to keep an eye out for differences.
