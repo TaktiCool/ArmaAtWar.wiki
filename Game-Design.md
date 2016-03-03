@@ -136,10 +136,10 @@ Aspects of ArmA that are unbalanced, broken, or need fixing to help make Project
 
 **_2. Aircraft targeting systems._**
 
-Currently all guided missiles have an overly simplistic targeting system which makes their usage considerably overpowered and unrealistic. While this isn't as large an issue with ground combat, its a much larger issue with air combat, specifically with air to ground combat. 
+* Currently all guided missiles have an overly simplistic targeting system which makes their usage considerably overpowered and unrealistic. While this isn't as large an issue with ground combat, its a much larger issue with air combat, specifically with air to ground combat. 
 
-Aircraft are currently able to fly over an area, and have a targeting computer automatically detect and engage any hostile ground vehicle simply by repeatedly pressing the "next target" key. This allows aircraft to destroy any ground target, regardless of cover, countermeasures, concealment, or any other factors, making their use exceedingly unbalancing. Even while unarmed, the air to ground radar is unrealistically powerful in revealing enemy locations.
+* Aircraft are currently able to fly over an area, and have a targeting computer automatically detect and engage any hostile ground vehicle simply by repeatedly pressing the "next target" key. This allows aircraft to destroy any ground target, regardless of cover, countermeasures, concealment, or any other factors, making their use exceedingly unbalancing. Even while unarmed, the air to ground radar is unrealistically powerful in revealing enemy locations.
 
-Hopefully our team can find a way to considerably decrease the effectiveness of air to ground guided weapons... by removing the "auto detection" radar entirely, forcing air to ground guided weapons to be guided manually, or by decreasing the detection range and direction by a considerable amount.
+* Hopefully our team can find a way to considerably decrease the effectiveness of air to ground guided weapons... by removing the "auto detection" radar entirely, forcing air to ground guided weapons to be guided manually, or by decreasing the detection range and direction by a considerable amount.
 
-Until these things are done, air assets in Project Reality: ArmA 3 will need to be severely restricted in either availability or armament.
+* Until these things are done, air assets in Project Reality: ArmA 3 will need to be severely restricted in either availability or armament.
