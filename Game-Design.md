@@ -79,3 +79,42 @@ Features that have more finely tuned game-play impacts, and need to be carefully
 
 **_2. Logistical management and request system._**
 
+> This system is very completely and consciously different from the original Project Reality logistical system. 
+
+> As opposed to generic highly scripted crates that allow players to "deploy" emplacements nearby... we instead allow players to request simple preloaded crates carrying specific materials that can be used in the field. We feel this design helps implement Project Reality's logistical mentality in a way which is compatible with ArmA's detailed inventory system.
+
+> Officers and logistical crew chiefs/pilots are able to request supplies from primary bases and forward outposts. Primary bases carry larger materials, while forward outposts primarily carry munitions and basic supplies. The following list outlines where supply crates are available, how often they can be requested, and what materials they contain.
+
+> Emplacements:
+
+> * Forward Outpost Crate (requestable from Primary Base, 3x per 30 minutes) - Can be deployed into a forward outpost. Contains 25 assorted sandbags, 10 basic ammunition crates, 5 advanced ammunition crates, 2 heavy ammunition crates, 3 heavy machine gun emplacements, and 6 heavy machine gun emplacement magazines.
+> * Heavy Machine Gun Crate (requestable from Primary Base, 5x per 30 minutes) - Contains 15 assorted sandbags, 2 heavy machine gun emplacements, and 4 heavy machine gun emplacement magazines.
+> * Heavy Anti Tank Crate (requestable from Primary Base, 2x per 30 minutes) - Contains 15 assorted sandbags, 2 heavy anti tank emplacements, and 2 heavy anti tank emplacement magazines.
+> * Heavy Anti Air Crate (requestable from Primary Base, 2x per 30 minutes) - Contains 15 assorted sandbags, 2 anti air emplacements, and 2 heavy anti air emplacement magazines.
+> * Mortar Crate (requestable from Primary Base, 1x per 30 minutes) - Contains 15 assorted sandbags, 2 mortar emplacements, and 2 mortar emplacement magazines.
+
+> Basic Supplies:
+
+> * Foritification Supplies (requestable from Primary Base & Forward Outpost, 15x per 30 minutes) - Contains 25 assorted sandbags.
+> * Medical Supplies (requestable from Primary Base & Forward Outpost, 15x per 30 minutes) - Contains 25 patches, 5 medikits, and 10 color signal smoke grenades.
+
+> Basic Munitions:
+
+> * Basic Ammunition (requestable from Primary Base & Forward Outpost, 15x per 30 minutes) - Contains 25 rifleman magazines, 15 auto-rifleman magazines, 10 marksman magazines, 15 standard grenades, 10 standard smoke grenades, 15 underslung grenades, 10 underslung smoke grenades, 10 color signal smoke grenades, and 8 light anti tank rounds.
+> * Advanced Ammunition (requestable from Primary Base & Forward Outpost, 10x per 30 minutes) - Contains 25 caseless magazines, 15 sniper rifle magazines, 20 sidearm magazines, and 10 color signal smoke grenades.
+> * Heavy Ammunition (requestable from Primary Base & Forward Outpost, 5x per 30 minutes) - Contains 15 light anti tank rounds, 8 heavy anti tank rounds, and 8 anti air rounds
+
+> Emplacement Munitions:
+
+> * HMG Munitions (requestable from Primary Base & Forward Outpost, 10x per 30 minutes) - Contains 5 heavy machine gun emplacement magazines
+> * HAT Munitions (requestable from Primary Base & Forward Outpost, 5x per 30 minutes) - Contains 2 heavy anti tank emplacement magazines
+> * AA Munitions (requestable from Primary Base & Forward Outpost, 5x per 30 minutes) - Contains 2 heavy anti air emplacement magazines
+> * Mortar Munitions (requestable from Primary Base & Forward Outpost, 2x per 30 minutes) - Contains 2 mortar emplacement magazines
+
+> Vehicle Supplies:
+
+> * Field Repair Crate (requestable from Primary Base & Forward Outpost, 3x per 30 minutes) - Contains 5 toolkits
+> * Field Rearm Crate (requestable from Primary Base & Forward Outpost, 3x per 30 minutes) - Allows a single vehicle to be completely rearmed once.
+> * Field Refuel Crate (requestable from Primary Base & Forward Outpost, 3x per 30 minutes) - Allows a single vehicle to be completely refueled once.
+
+**_2. Forward deployment system._**
