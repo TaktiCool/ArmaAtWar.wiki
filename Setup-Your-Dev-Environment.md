@@ -14,15 +14,15 @@
 
     `mklink /D "P:\pr\PRA3" "[PRA3 PROJECT FOLDER]\serverAddons\PRA3"`
 
-    `mklink /D "C:\Users\[YOUR USERNAME]\Documents\Arma 3\MPMissions\PRA3_vDev.Stratis" "[PRA3 PROJECT FOLDER]\mission\PRA3_vDev.Stratis"`
+    `mklink /D "C:\Users\[YOUR USERNAME]\Documents\Arma 3\MPMissions\PRA3" "[PRA3 PROJECT FOLDER]\mission"`
 
-    `mklink /D "[YOUR ARMA3 MAINFOLDER]\MPMissions\PRA3_vDev.Stratis" "[PRA3 PROJECT FOLDER]\mission\PRA3_vDev.Stratis"`
+    `mklink /D "[YOUR ARMA3 MAINFOLDER]\MPMissions\PRA3" "[PRA3 PROJECT FOLDER]\mission"`
 
     ## Win 8
     `mklink /D /J "[YOUR ARMA3 MAINFOLDER]\pr\PRA3" "[PRA3 PROJECT FOLDER]\serverAddons\PRA3"`
 
     `mklink /D /J "P:\pr\PRA3\" "[PRA3 PROJECT FOLDER]\serverAddons\PRA3"`
 
-    `mklink /D /J "C:\Users\[YOUR USERNAME]\Documents\Arma 3\MPMissions\PRA3_vDev.Stratis" "[PRA3 PROJECT FOLDER]\mission\PRA3_vDev.Stratis"`
+    `mklink /D /J "C:\Users\[YOUR USERNAME]\Documents\Arma 3\MPMissions\PRA3" "[PRA3 PROJECT FOLDER]\mission"`
 
-    `mklink /D /J "[YOUR ARMA3 MAINFOLDER]\MPMissions\PRA3_vDev.Stratis" "[PRA3 PROJECT FOLDER]\mission\PRA3_vDev.Stratis"`
+    `mklink /D /J "[YOUR ARMA3 MAINFOLDER]\MPMissions\PRA3" "[PRA3 PROJECT FOLDER]\mission"`
