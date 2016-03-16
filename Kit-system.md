@@ -120,6 +120,8 @@ Kit selection should work like this:
 Basic => Enhanced => Basic => Specialist (Enhanced is available too) => Enhanced => Enhanced => Basic => Specialist (Enhanced is available too) => Enhanced  
 
 A squad with nine member consists of THREE basic, FOUR enhanced and TWO specialist kits.  
+Each specialist kit can be exchanged with a enhanced or basic kit.  
+Each enhanced kit can be exchanged with a basic kit.  
 
 For example in rifle squad:
 
