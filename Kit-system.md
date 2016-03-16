@@ -24,7 +24,7 @@ This kit is only available ONCE PER SQUAD. It contains some equipment for better
 
 requiredGroupMembersPerKit: 1  
 ### Medic
-This kit allows improved treatment of wounds. The rest of the gear is like the rifleman.
+This kit allows improved treatment of wounds. The firepower should be less than rifleman.
 
 requiredGroupMembersPerKit: 1  
 ### Automatic rifleman
@@ -87,6 +87,10 @@ requiredGroupMembersPerKit: 1
 This kit has a silencer.
 
 requiredGroupMembersPerKit: 1 
+### Mortar operator
+This kit allows use of mortar.
+
+requiredGroupMembersPerKit: 2 
 ## Squad types
 ### Common
 This kit group contains kits that everyone can use at any time.
@@ -102,6 +106,7 @@ requiredPlayers: 1
 - Rifleman
 - Medic
 - Squad leader (only ONCE per squad)
+
 - Automatic rifleman
 - Grenadier
 - Marksman
@@ -119,6 +124,7 @@ requiredPlayers: 15
 - Rifleman
 - Medic
 - Squadleader (only ONCE per squad)
+
 - Heavy Anti-Tank
 - Heavy machine gun
 - Ammo bearer
@@ -153,4 +159,5 @@ groupSize: 3
 requiredGroups: 4  
 requiredPlayers: 20  
 
-- 
+- Rifleman
+- Mortar operator
