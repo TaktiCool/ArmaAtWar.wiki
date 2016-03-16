@@ -1,6 +1,7 @@
 # Kit System
 ## Definitions
 ### Kit
+THERE IS ONLY ONE KIT GROUP PER KIT  
 A kit defines:
 - kitGroup: a group attribute which is used for kit limitations
 - availableInSquads: a list of squad types where the kit is available
