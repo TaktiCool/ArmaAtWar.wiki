@@ -120,6 +120,7 @@ Kit selection should work like this:
 Basic => Enhanced => Basic => Specialist (Enhanced is available too) => Enhanced => Enhanced => Basic => Specialist (Enhanced is available too) => Enhanced
 
 For example in rifle squad:
+
 1. Squad leader
 2. Autorifleman
 3. Rifleman
