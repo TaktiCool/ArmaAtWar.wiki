@@ -7,8 +7,12 @@ A kit defines:
 - special attributes that allow you more than others can do (e.g. use vehicles, improved wound treatment, etc.)
 - the gear you have at spawn
 
+### Kit groups
+Kit groups limit the available kits to one of the group.
+- requiredGroupMembersPerKit: how many squad members have to exists to make ONE KIT OF THE GROUP available for your squad
+
 ### Squad type
-THERE IS ONLY ONE TYPE PER SQUAD
+THERE IS ONLY ONE TYPE PER SQUAD  
 A squad type defines:
 - groupSize: the maximum member count of the squad
 - requiredPlayers: how many players have to be at your side to make ONE SQUAD OF THIS TYPE available for your side
@@ -18,79 +22,101 @@ A squad type defines:
 ### Rifleman
 This is the normal soldier without any special stuff.
 
-requiredGroupMembersPerKit: 1  
+availableInSquads: Rifle, Weapon, Mortar team  
+kitGroup: Basic  
 ### Squad leader
 This kit is only available ONCE PER SQUAD. It contains some equipment for better commanding (e.g. GPS, Binocular, colored smoke grenades).
 
-requiredGroupMembersPerKit: 1  
+availableInSquads: Rifle, Weapon  
+kitGroup: Basic  
 ### Medic
 This kit allows improved treatment of wounds. The firepower should be less than rifleman.
 
-requiredGroupMembersPerKit: 1  
+availableInSquads: Rifle, Weapon  
+kitGroup: Basic  
 ### Automatic rifleman
 This kit has a machine gun.  
 
-requiredGroupMembersPerKit: 2  
+availableInSquads: Rifle  
+kitGroup: Enhanced  
 ### Grenadier
 This kit has an under-slung grenade launcher.
 
-requiredGroupMembersPerKit: 2  
+availableInSquads: Rifle  
+kitGroup: Enhanced  
 ### Marksman
 This kit is like rifleman with better scope and DMR rifle.
 
-requiredGroupMembersPerKit: 2  
+availableInSquads: Rifle  
+kitGroup: Enhanced  
 ### Engineer
 This kit allows player to repair damaged vehicles. Gear is like rifleman.
 
-requiredGroupMembersPerKit: 2  
+availableInSquads: Rifle  
+kitGroup: Enhanced  
 ### Anti-Air
 This kit has an AA launcher.
 
-requiredGroupMembersPerKit: 2  
+availableInSquads: Rifle  
+kitGroup: Enhanced  
 ### Light Anti-Tank
 This kit has an unguided AT launcher.
 
-requiredGroupMembersPerKit: 2  
+availableInSquads: Rifle  
+kitGroup: Enhanced  
 ### Heavy Anti-Tank
 This kit has an guided AT launcher and probably more ammunition than the LAT kit.
 
-requiredGroupMembersPerKit: 2  
+availableInSquads: Weapon  
 ### Heavy machine gun
 RATATATATATATATATATATA
 
-requiredGroupMembersPerKit: 2  
+availableInSquads: Weapon  
+kitGroup: Enhanced  
 ### Ammo bearer
 This kit has a big backpack with a lot of ammunition.
 
-requiredGroupMembersPerKit: 2  
+availableInSquads: Weapon  
+kitGroup: Enhanced  
 ### Driver
 This kit allows player to drive armored vehicles.
 
-requiredGroupMembersPerKit: 2 
+availableInSquads: Vehicle operators  
+kitGroup: Basic  
 ### Crewman
 This kit allows player to sit at vehicle cannons.
 
-requiredGroupMembersPerKit: 1 
+availableInSquads: Vehicle operators, Helicopter operators  
+kitGroup: Basic  
 ### Pilot
 This kit allows player to fly helicopters.
 
-requiredGroupMembersPerKit: 2 
+availableInSquads: Helicopter operators  
+kitGroup: Basic  
 ### Sniper
 This kit has a ghillie suit and a sniper rifle.
 
-requiredGroupMembersPerKit: 1 
+availableInSquads: Recon  
+kitGroup: Basic  
 ### Spotter
 This kit has a ghillie suit and a rangefinder.
 
-requiredGroupMembersPerKit: 1 
+availableInSquads: Recon  
 ### Specialist
 This kit has a silencer.
 
-requiredGroupMembersPerKit: 1 
+availableInSquads: Recon  
+kitGroup: Basic  
 ### Mortar operator
 This kit allows use of mortar.
 
-requiredGroupMembersPerKit: 2 
+availableInSquads: Mortar team  
+kitGroup: Basic  
+## Kit groups
+### Basic
+requiredGroupMembersPerKit: 1  
+### Enhanced
+requiredGroupMembersPerKit: 2  
 ## Squad types
 ### Rifle
 This kit group represents a rifle squad.
@@ -129,14 +155,14 @@ requiredPlayers: 20
 * Spotter
 * Specialist
 
-### Vehicleoperators
+### Vehicle operators
 groupSize: 4  
 requiredGroups: 2  
 requiredPlayers: 10  
 * Driver
 * Crewman
 
-### Pilots
+### Helicopter operators
 groupSize: 4  
 requiredGroups: 2  
 requiredPlayers: 15  
