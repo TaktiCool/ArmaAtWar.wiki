@@ -19,7 +19,7 @@ A squad type defines:
 This is the normal soldier without any special stuff.
 
 requiredGroupMembersPerKit: 1  
-### Squadleader
+### Squad leader
 This kit is only available ONCE PER SQUAD. It contains some equipment for better commanding (e.g. GPS, Binocular, colored smoke grenades).
 
 requiredGroupMembersPerKit: 1  
@@ -123,7 +123,7 @@ requiredPlayers: 15
 
 - Rifleman
 - Medic
-- Squadleader (only ONCE per squad)
+- Squad leader (only ONCE per squad)
 
 - Heavy Anti-Tank
 - Heavy machine gun
