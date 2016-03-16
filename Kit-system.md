@@ -117,7 +117,9 @@ availableInSquads: Mortar team
 kitGroup: Basic  
 ## Kit groups
 Kit selection should work like this:  
-Basic => Enhanced => Basic => Specialist (Enhanced is available too) => Enhanced => Enhanced => Basic => Specialist (Enhanced is available too) => Enhanced
+Basic => Enhanced => Basic => Specialist (Enhanced is available too) => Enhanced => Enhanced => Basic => Specialist (Enhanced is available too) => Enhanced  
+
+A squad with nine member consists of THREE basic, FOUR enhanced and TWO specialist kits.  
 
 For example in rifle squad:
 
