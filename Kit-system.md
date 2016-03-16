@@ -70,6 +70,7 @@ kitGroup: Enhanced
 This kit has an guided AT launcher and probably more ammunition than the LAT kit.
 
 availableInSquads: Weapon  
+kitGroup: Enhanced  
 ### Heavy machine gun
 RATATATATATATATATATATA
 
