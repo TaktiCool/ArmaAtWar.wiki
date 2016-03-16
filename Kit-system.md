@@ -30,10 +30,10 @@ This kit is only available ONCE PER SQUAD. It contains some equipment for better
 availableInSquads: Rifle, Weapon  
 kitGroup: Basic  
 ### Medic
-This kit allows improved treatment of wounds. The firepower should be less than rifleman.
+This kit allows improved treatment of wounds.
 
 availableInSquads: Rifle, Weapon  
-kitGroup: Basic  
+kitGroup: Specialist  
 ### Automatic rifleman
 This kit has a machine gun.  
 
@@ -82,7 +82,7 @@ kitGroup: Basic
 This kit allows player to drive armored vehicles.
 
 availableInSquads: Vehicle operators  
-kitGroup: Basic  
+kitGroup: Specialist  
 ### Crewman
 This kit allows player to sit at vehicle cannons.
 
@@ -117,6 +117,8 @@ kitGroup: Basic
 requiredGroupMembersPerKit: 1  
 ### Enhanced
 requiredGroupMembersPerKit: 2  
+### Specialist
+requiredGroupMembersPerKit: 3  
 ## Squad types
 ### Rifle
 This kit group represents a rifle squad.
