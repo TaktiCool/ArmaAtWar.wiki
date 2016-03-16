@@ -92,72 +92,60 @@ This kit allows use of mortar.
 
 requiredGroupMembersPerKit: 2 
 ## Squad types
-### Common
-This kit group contains kits that everyone can use at any time.
-
-
-### Enhanced
+### Rifle
 This kit group represents a rifle squad.
 
 groupSize: 9  
 requiredGroups: 1  
 requiredPlayers: 1  
+* Rifleman
+* Medic
+* Squad leader
+* Automatic rifleman
+* Grenadier
+* Marksman
+* Anti-Air
+* Light Anti-Tank
+* Engineer
 
-- Rifleman
-- Medic
-- Squad leader (only ONCE per squad)
-
-- Automatic rifleman
-- Grenadier
-- Marksman
-- Anti-Air
-- Light Anti-Tank
-- Engineer
-
-### Heavy
+### Weapon
 This kit group represents a weapon squad.
 
 groupSize: 9  
 requiredGroups: 3  
 requiredPlayers: 15  
-
-- Rifleman
-- Medic
-- Squad leader (only ONCE per squad)
-
-- Heavy Anti-Tank
-- Heavy machine gun
-- Ammo bearer
+* Rifleman
+* Medic
+* Squad leader (only ONCE per squad)
+* Heavy Anti-Tank
+* Heavy machine gun
+* Ammo bearer
 
 ### Recon
 groupSize: 4  
 requiredGroups: 4  
 requiredPlayers: 20  
-
-- Sniper
-- Spotter
-- Specialist
+* Sniper
+* Spotter
+* Specialist
 
 ### Vehicleoperators
 groupSize: 4  
 requiredGroups: 2  
 requiredPlayers: 10  
-
-- Driver
-- Crewman
+* Driver
+* Crewman
 
 ### Pilots
 groupSize: 4  
 requiredGroups: 2  
 requiredPlayers: 15  
-
-- Pilot
-- Crewman
+* Pilot
+* Crewman
 
 ### Mortar team
 groupSize: 3  
 requiredGroups: 4  
 requiredPlayers: 20  
-
-- Rifleman
-- Mortar operator
+* Rifleman
+* Mortar operator
