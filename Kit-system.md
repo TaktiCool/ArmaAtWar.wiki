@@ -30,7 +30,7 @@ kitGroup: Unlimited
 This kit is only available ONCE PER SQUAD. It contains some equipment for better commanding (e.g. GPS, Binocular, colored smoke grenades).
 
 availableInSquads: Rifle, Weapon  
-kitGroup: Basic  
+kitGroup: Unlimited  
 ### Medic
 This kit allows improved treatment of wounds.
 
