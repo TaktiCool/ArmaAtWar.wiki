@@ -62,10 +62,10 @@ This kit group contains kits that everyone can use at any time.
 ### Enhanced
 This kit group represents a rifle squad.
 
-groupSize: 9
-requiredGroupMembersPerKit: 2
-requiredGroups: 1
-requiredPlayers: 1
+groupSize: 9  
+requiredGroupMembersPerKit: 2  
+requiredGroups: 1  
+requiredPlayers: 1  
 
 - Automatic rifleman
 - Grenadier
@@ -77,39 +77,39 @@ requiredPlayers: 1
 ### Heavy
 This kit group represents a weapon squad.
 
-groupSize: 9
-requiredGroupMembersPerKit: 2
-requiredGroups: 3
-requiredPlayers: 15
+groupSize: 9  
+requiredGroupMembersPerKit: 2  
+requiredGroups: 3  
+requiredPlayers: 15  
 
 - Heavy Anti-Tank
 - Heavy machine gun
 - Ammo bearer
 
 ### Recon
-groupSize: 4
-requiredGroupMembersPerKit: 1
-requiredGroups: 4
-requiredPlayers: 20
+groupSize: 4  
+requiredGroupMembersPerKit: 1  
+requiredGroups: 4  
+requiredPlayers: 20  
 
 - Sniper
 - Spotter
 - Specialist
 
 ### Vehicleoperators
-groupSize: 4
-requiredGroupMembersPerKit: 1
-requiredGroups: 2
-requiredPlayers: 10
+groupSize: 4  
+requiredGroupMembersPerKit: 1  
+requiredGroups: 2  
+requiredPlayers: 10  
 
 - Driver
 - Crewman
 
 ### Pilots
-groupSize: 4
-requiredGroupMembersPerKit: 1
-requiredGroups: 2
-requiredPlayers: 15
+groupSize: 4  
+requiredGroupMembersPerKit: 1  
+requiredGroups: 2  
+requiredPlayers: 15  
 
 - Pilot
 - Crewman
