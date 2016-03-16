@@ -2,7 +2,8 @@
 ## Definitions
 ### Kit
 A kit defines:
-- a group attribute which is used for kit limitations
+- kitGroup: a group attribute which is used for kit limitations
+- availableInSquads: a list of squad types where the kit is available
 - name and icon for others to identify your kit (visible in nametag)
 - special attributes that allow you more than others can do (e.g. use vehicles, improved wound treatment, etc.)
 - the gear you have at spawn
