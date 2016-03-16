@@ -87,7 +87,7 @@ requiredGroupMembersPerKit: 1
 This kit has a silencer.
 
 requiredGroupMembersPerKit: 1 
-## Kit classifications
+## Squad types
 ### Common
 This kit group contains kits that everyone can use at any time.
 
