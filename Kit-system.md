@@ -117,10 +117,13 @@ availableInSquads: Mortar team
 kitGroup: Basic  
 ## Kit groups
 ### Basic
+Every squad member can select a basic kit.
 requiredGroupMembersPerKit: 1  
 ### Enhanced
+One of two squad members can select an enhanced kit.
 requiredGroupMembersPerKit: 2  
 ### Specialist
+One of three squad members can select a specialist kit.
 requiredGroupMembersPerKit: 3  
 ## Squad types
 ### Rifle
