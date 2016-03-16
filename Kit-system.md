@@ -25,7 +25,7 @@ A squad type defines:
 This is the normal soldier without any special stuff.
 
 availableInSquads: Rifle, Weapon, Mortar team  
-kitGroup: Basic  
+kitGroup: Unlimited  
 ### Squad leader
 This kit is only available ONCE PER SQUAD. It contains some equipment for better commanding (e.g. GPS, Binocular, colored smoke grenades).
 
@@ -40,47 +40,47 @@ kitGroup: Specialist
 This kit has a machine gun.  
 
 availableInSquads: Rifle  
-kitGroup: Enhanced  
+kitGroup: Limited  
 ### Grenadier
 This kit has an under-slung grenade launcher.
 
 availableInSquads: Rifle  
-kitGroup: Enhanced  
+kitGroup: Limited  
 ### Marksman
 This kit is like rifleman with better scope and DMR rifle.
 
 availableInSquads: Rifle  
-kitGroup: Enhanced  
+kitGroup: Limited  
 ### Engineer
 This kit allows player to repair damaged vehicles. Gear is like rifleman.
 
 availableInSquads: Rifle  
-kitGroup: Enhanced  
+kitGroup: Limited  
 ### Anti-Air
 This kit has an AA launcher.
 
 availableInSquads: Rifle  
-kitGroup: Enhanced  
+kitGroup: Limited  
 ### Light Anti-Tank
 This kit has an unguided AT launcher.
 
 availableInSquads: Rifle  
-kitGroup: Enhanced  
+kitGroup: Limited  
 ### Heavy Anti-Tank
 This kit has an guided AT launcher and probably more ammunition than the LAT kit.
 
 availableInSquads: Weapon  
-kitGroup: Enhanced  
+kitGroup: Limited  
 ### Heavy machine gun
 RATATATATATATATATATATA
 
 availableInSquads: Weapon  
-kitGroup: Enhanced  
+kitGroup: Limited  
 ### Ammo bearer
 This kit has a big backpack with a lot of ammunition.
 
 availableInSquads: Weapon  
-kitGroup: Basic  
+kitGroup: Unlimited  
 ### Driver
 This kit allows player to drive armored vehicles.
 
@@ -90,31 +90,32 @@ kitGroup: Specialist
 This kit allows player to sit at vehicle cannons.
 
 availableInSquads: Vehicle operators, Helicopter operators  
-kitGroup: Basic  
+kitGroup: Unlimited  
 ### Pilot
 This kit allows player to fly helicopters.
 
 availableInSquads: Helicopter operators  
-kitGroup: Basic  
+kitGroup: Unlimited  
 ### Sniper
 This kit has a ghillie suit and a sniper rifle.
 
 availableInSquads: Recon  
-kitGroup: Basic  
+kitGroup: Limited  
 ### Spotter
 This kit has a ghillie suit and a rangefinder.
 
 availableInSquads: Recon  
+kitGroup: Unlimited  
 ### Specialist
 This kit has a silencer.
 
 availableInSquads: Recon  
-kitGroup: Basic  
+kitGroup: Unlimited  
 ### Mortar operator
 This kit allows use of mortar.
 
 availableInSquads: Mortar team  
-kitGroup: Basic  
+kitGroup: Limited  
 ## Kit groups
 Kit selection should work like this:  
 Basic => Enhanced => Basic => Specialist (Enhanced is available too) => Enhanced => Enhanced => Basic => Specialist (Enhanced is available too) => Enhanced  
@@ -135,10 +136,10 @@ For example in rifle squad:
 8. Medic
 9. Light Anti-Tank  
 
-### Basic
+### Unlimited
 Every squad member can select a basic kit.  
 requiredGroupMembersPerKit: 1  
-### Enhanced
+### Limited
 One of two squad members can select an enhanced kit.  
 requiredGroupMembersPerKit: 2  
 ### Specialist
