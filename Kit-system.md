@@ -77,7 +77,7 @@ kitGroup: Enhanced
 This kit has a big backpack with a lot of ammunition.
 
 availableInSquads: Weapon  
-kitGroup: Enhanced  
+kitGroup: Basic  
 ### Driver
 This kit allows player to drive armored vehicles.
 
