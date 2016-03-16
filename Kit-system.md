@@ -116,6 +116,20 @@ This kit allows use of mortar.
 availableInSquads: Mortar team  
 kitGroup: Basic  
 ## Kit groups
+Kit selection should work like this:  
+Basic => Enhanced => Basic => Specialist (Enhanced is available too) => Enhanced => Enhanced => Basic => Specialist (Enhanced is available too) => Enhanced
+
+For example in rifle squad:
+1. Squad leader
+2. Autorifleman
+3. Rifleman
+4. Medic
+5. Grenadier
+6. Autorifleman
+7. Rifleman
+8. Medic
+9. Light Anti-Tank  
+
 ### Basic
 Every squad member can select a basic kit.  
 requiredGroupMembersPerKit: 1  
@@ -124,7 +138,7 @@ One of two squad members can select an enhanced kit.
 requiredGroupMembersPerKit: 2  
 ### Specialist
 One of three squad members can select a specialist kit.  
-requiredGroupMembersPerKit: 3  
+requiredGroupMembersPerKit: 4  
 ## Squad types
 ### Rifle
 This kit group represents a rifle squad.
