@@ -19,7 +19,7 @@ Each squad has a type which determines the available kits for the squad members.
 ### Change side
 A player can switch to the other side when he is dead.  
 When a player changes the side he leaves his old squad first. See "Leaving" below.  
-Then he spawns as a temporary DEAD unit.  
+Then he spawns as a temporary unit.  
 
 ### Creation
 A squad can be created by any player.
@@ -27,11 +27,11 @@ When a player creates a new squad he leaves his old squad first. See "Leaving" b
 Creating requires a valid description and a valid type.
 
 ### Joining
-A player can join a new squad when he is dead. The squad has to be different from his current squad.  
+A player can join a new squad at any time. The squad has to be different from his current squad.  
 Joining a full squad is not possible.
 
 ### Leaving
-A player can leave a squad only when he is dead. If he was the only member of his squad the squad gets deleted. This ensures his old squad ID may be available if his old squad got abandoned.  
+A player can leave a squad at any time. If he was the only member of his squad the squad gets deleted. This ensures his old squad ID may be available if his old squad got abandoned.  
 
 ### Kicking
 A squad leader can kick members of his own squad at any time. The kicked player becomes "squadless" until he dies.  
