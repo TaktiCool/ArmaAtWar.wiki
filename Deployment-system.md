@@ -1,5 +1,23 @@
 # Deployment system
 
+## Attributes
+
+### ID
+Each deployment point need an unique id.
+
+### Name
+This is the name which is visible to the players.
+
+### Icon
+
+### Position
+
+### Condition
+
+### Arguments
+
+### Objects
+
 ## Base
 Each side has its own base. The base has to be exist at any time.  
 The base is a valid spawn point for any player at any time.  
