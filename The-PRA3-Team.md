@@ -1,7 +1,7 @@
 ## PRA3 Team
 
-### Management & PR
-Bluedrake42 - Projectmanager, PR
+### Management & Public Relations
+Bluedrake42 - Project Manager
 
 ###Development Team
 Hoegnison - Teamleader
