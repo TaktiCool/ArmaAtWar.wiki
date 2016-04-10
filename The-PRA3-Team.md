@@ -6,10 +6,10 @@ Bluedrake42 - Projectmanager, PR
 ###Development Team
 Hoegnison - Teamleader
 
-jokoho482 - Developer 
+jokoho482 - Scripting, Performance 
 
-NetFusion - Developer
+NetFusion - Scripting, UI
 
-BadGuy    - Developer
+BadGuy    - Scripting, Config, UI
 
 Mitsu     - UI Design
