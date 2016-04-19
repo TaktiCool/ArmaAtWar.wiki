@@ -7,5 +7,5 @@
 **Closed Playtest** - 23.05.16
 ***
 
-__Keep in mind that dates can be changed due this is a hobby project :)__
+Keep in mind that dates can be changed due this is a hobby project :)
 
