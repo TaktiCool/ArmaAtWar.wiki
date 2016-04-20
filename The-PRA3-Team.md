@@ -4,7 +4,7 @@
 Bluedrake42 - Project Manager
 
 ###Development Team
-Hoegnison - Teamleader
+Hoegnison - Dev. Teamleader
 
 jokoho482 - Scripting, Performance 
 
