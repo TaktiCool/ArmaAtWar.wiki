@@ -1,6 +1,6 @@
 Core - Joko
 
-Kit - Netfusion
+Kit - NetFusion
 
 Logistic - Joko
 
