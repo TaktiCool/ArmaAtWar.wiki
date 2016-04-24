@@ -1,23 +1,23 @@
-Core -> Joko
+Core - Joko
 
-Kit -> Netfusion
+Kit - Netfusion
 
-Logistic -> Joko
+Logistic - Joko
 
-Mission -> Joko
+Mission - Joko
 
-Nametags -> Joko
+Nametags - Joko
 
-Revive -> Badguy
+Revive - Badguy
 
-Sector -> Badguy
+Sector - Badguy
 
-Tickets -> Badguy
+Tickets - Badguy
 
-RespawnUI -> NetFusion
+RespawnUI - NetFusion
 
-Deployment -> NetFusion
+Deployment - NetFusion
 
-Squad -> NetFusion
+Squad - NetFusion
 
-UnitTracker -> BadGuy
+UnitTracker - BadGuy
