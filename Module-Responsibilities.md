@@ -21,3 +21,5 @@ Deployment - NetFusion
 Squad - NetFusion
 
 UnitTracker - BadGuy
+
+VehicleRespawn - BadGuy
