@@ -9,6 +9,7 @@
 7. PostInit  
 --------- New Frame (maybe more depence on how big the Queue is and how big the Trafic is)  
 8. JIP Queue  
-  
+9. missionStarted Event (depents on PC Speed how long this take)  
+
 Remeber that the init and Post Init get Executed on the server Earlyer than on a Client!  
 
