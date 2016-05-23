@@ -20,8 +20,8 @@ The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", "SHOULD", "S
 * Opening parentheses for control structures MUST NOT have a space after them, and closing parentheses for control structures MUST NOT have a space before.
 
 ### 2. Files
-## 2.1 File Ending
+#### 2.1 File Ending
 Every file MUST end with an empty line.
 
-## 2.2 Character Encoding
+#### 2.2 Character Encoding
 SQF code MUST use only UTF-8 without BOM.
