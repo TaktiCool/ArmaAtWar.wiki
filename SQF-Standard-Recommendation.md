@@ -28,7 +28,8 @@ All files MUST end with an single line, containing only a single newline (LF) ch
 SQF code MUST use only UTF-8 without BOM.  
 
 #### 3.2 Extensions
-All SQF files MUST use the `.sqf` file extension.  
+All SQF files MUST have the `.sqf` extension.  
+All Header files MUST have the `.hpp` extension. The only exception is the `config.cpp` file.
 
 #### 3.3 Lines
 There MUST NOT be a hard limit on line length.  
@@ -43,6 +44,17 @@ Code MUST use an indent of 4 spaces, and MUST NOT use tabs for indenting.
 N.b.: Using only spaces, and not mixing spaces with tabs, helps to avoid problems with diffs, patches, history, and annotations. The use of spaces also makes it easy to insert fine-grained sub-indentation for inter-line alignment.  
 
 ### 4. Comments
+All comments SHOULD be well-written, clear and meaningful.
+All comments MUST be up-to-date.
+
+#### 4.1 Line Comments
+Line comments MUST use `//` characters followed by a single space.
+
+#### 4.2 Block comments
+Use block comments for formal documentations such as file headers.  
+Block comments MUST start in a new line with `/*` followed by a a single newline (LF) character.  
+Block comments MUST endin a new line with ` */` followed by a a single newline (LF) character.  
+Each line inside a block comment MUST start with ` *`.
 
 ### 5. Variables
 
