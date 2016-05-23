@@ -7,10 +7,7 @@ The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", "SHOULD", "S
 
 ### 1. Overview
 * Files MUST use only UTF-8 without BOM.
-* Files SHOULD *either* declare symbols (functions, constants, etc.)
-  *or* cause side-effects (e.g. generate output, etc.)
-  but SHOULD NOT do both.
-* Class names MUST be declared in `StudlyCaps`.
+* Variable names MUST be declared in `camelCase`.
 * Method names MUST be declared in `camelCase`.
 * Code MUST use 4 spaces for indenting, not tabs.
 * There MUST NOT be a hard limit on line length; the soft limit MUST be 120 characters; lines SHOULD be 80 characters or less.
@@ -19,9 +16,36 @@ The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", "SHOULD", "S
 * Opening braces for control structures MUST go on the same line, and closing braces MUST go on the next line after the body.
 * Opening parentheses for control structures MUST NOT have a space after them, and closing parentheses for control structures MUST NOT have a space before.
 
-### 2. Files
-#### 2.1 File Ending
-Every file MUST end with an empty line.
+### 2. Folders
+All folders SHOULD be named in `StudlyCaps`.
 
-#### 2.2 Character Encoding
-SQF code MUST use only UTF-8 without BOM.
+### 3. Files
+All files SHOULD be named in `camelCase`.  
+All files MUST use the Unix LF (linefeed) line ending.  
+All files MUST end with an single line, containing only a single newline (LF) character.  
+
+#### 3.1 Character Encoding
+SQF code MUST use only UTF-8 without BOM.  
+
+#### 3.2 Extensions
+All SQF files MUST use the `.sqf` file extension.  
+
+#### 3.3 Lines
+There MUST NOT be a hard limit on line length.  
+The soft limit on line length MUST be 120 characters; automated style checkers MUST warn but MUST NOT error at the soft limit.  
+Lines SHOULD NOT be longer than 80 characters; lines longer than that SHOULD be split into multiple subsequent lines of no more than 80 characters each.  
+There MUST NOT be trailing whitespace at the end of lines.  
+Blank lines MAY be added to improve readability and to indicate related blocks of code except where explicitly forbidden.
+There MUST NOT be more than one statement per line.  
+
+#### 3.4 Indenting
+Code MUST use an indent of 4 spaces, and MUST NOT use tabs for indenting.  
+N.b.: Using only spaces, and not mixing spaces with tabs, helps to avoid problems with diffs, patches, history, and annotations. The use of spaces also makes it easy to insert fine-grained sub-indentation for inter-line alignment.  
+
+### 4. Comments
+
+### 5. Variables
+
+### 6. Control Structures
+
+### 7. Conclusion
