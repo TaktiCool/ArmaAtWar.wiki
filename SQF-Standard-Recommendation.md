@@ -57,7 +57,22 @@ Block comments MUST endin a new line with ` */` followed by a a single newline (
 Each line inside a block comment MUST start with ` *`.
 
 ### 5. Variables
+All variable names MUST be declared in `camelCase`.
 
-### 6. Control Structures
+#### 5.1 Global Variables
+All global variables MUST start with a prefix followed by the module name, separated by underscores.
+Global variables MUST NOT contain the `fnc` prefix if the value is not callable code.  
 
-### 7. Conclusion
+Example: `PREFIX_Module_variableName`
+
+_For PRA3 this is done automatically with the GVAR macro._  
+
+#### 5.2 Private Variables
+All private variables MUST start with a single underscore.  
+The first occurrence in a file SHOULD be preceded by the `private` command. Exceptions are recursive functions.
+
+### 6. Functions
+
+### 7. Control Structures
+
+### 8. Conclusion
