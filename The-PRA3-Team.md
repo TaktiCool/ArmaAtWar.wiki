@@ -3,6 +3,8 @@
 ### Management & Public Relations
 Bluedrake42 - Project Manager
 
+Bren - Project Manager, IT infrastructure
+
 ###Development Team
 Hoegnison - Dev. Teamleader
 
