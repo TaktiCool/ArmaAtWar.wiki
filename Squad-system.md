@@ -9,7 +9,7 @@ The ID cannot be changed manually.
 
 ### Description
 Each squad has a SHORT description. This text is user-generated and should contain a basic information for new players.  
-Empty descriptions are invalid.
+Empty descriptions are Not invalid and should be create dynamicly if Emtpy.
 
 ### Type
 Each squad has a type which determines the available kits for the squad members. See kit system for further details.
