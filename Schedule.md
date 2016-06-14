@@ -11,5 +11,5 @@
 
 
 
-Keep in mind that dates can be changed due this is a hobby project :)
+Keep in mind that dates can be changed due this being a hobby project :)
 
