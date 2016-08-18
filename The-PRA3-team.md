@@ -13,3 +13,7 @@ NetFusion - Scripting, UI
 BadGuy    - Scripting, Config, UI
 
 Mitsu     - UI Design
+
+###QA
+undead    - QA Tester
+Andy B.   - QA Tester
