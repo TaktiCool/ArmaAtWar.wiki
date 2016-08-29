@@ -1,4 +1,3 @@
-# Release Process
 The release process of the PRA3 project is based on the well known git flow branching model. A good explanation about git flow is found in http://nvie.com/posts/a-successful-git-branching-model/. 
 
 In our case, the development branch is realised in the master branch which is our main development branch. Every small fix can be directly pushed into this branch. New features or modules has to be branched of this master branch named with the feature name. Also, for every overhaul of a module, a new branch should be created. After finishing the development of these feature branches, they can be merged into the master branch. 
