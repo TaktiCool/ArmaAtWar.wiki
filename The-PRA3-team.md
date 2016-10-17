@@ -16,3 +16,4 @@ Mitsu     - UI Design
 
 ###QA
 undead    - QA Tester
+Montie    - QA Tester
