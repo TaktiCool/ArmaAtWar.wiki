@@ -18,3 +18,5 @@ Mitsu     - UI Design
 undead    - QA Tester
 
 Montie    - QA Tester
+
+Tom Nedry - QA Tester
