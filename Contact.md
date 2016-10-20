@@ -1,3 +1,3 @@
 **Discord:**
 
-https://t.co/ql0UYea5Ld
+http://discord.me/pra3
