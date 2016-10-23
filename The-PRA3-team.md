@@ -4,7 +4,7 @@
 Bluedrake42 - Project Manager
 
 ###Development Team
-Hoegnison - Dev. Teamleader
+Hoegnison - Developent Lead
 
 jokoho482 - Scripting, Performance 
 
@@ -12,7 +12,9 @@ NetFusion - Scripting, UI
 
 BadGuy    - Scripting, Config, UI
 
-Mitsu     - UI Design
+Raven     - Scripting
+
+Mitsu     - UI Design, Public Relations
 
 ###QA
 undead    - QA Tester
