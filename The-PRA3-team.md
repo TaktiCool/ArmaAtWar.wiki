@@ -22,3 +22,5 @@ undead    - QA Tester
 Montie    - QA Tester
 
 Tom Nedry - QA Tester
+
+pchelka - QA Tester
