@@ -8,7 +8,7 @@
 ***
 **Iteration 0.13** - 05.11.16
 ***
-**Codefreeze - 17.11.16
+**Codefreeze** - 17.11.16
 ***
 **Iteration 0.14** - 19.11.16
 ***
