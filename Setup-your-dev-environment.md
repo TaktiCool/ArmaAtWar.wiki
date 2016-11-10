@@ -18,7 +18,7 @@
 
     `mklink /D "[YOUR ARMA3 MAINFOLDER]\MPMissions\PRA3" "[PRA3 PROJECT FOLDER]\mission"`
 
-    ## Win 8
+    ## Win 8 or higher
     `mklink /D /J "[YOUR ARMA3 MAINFOLDER]\pr\PRA3" "[PRA3 PROJECT FOLDER]\serverAddons\PRA3"`
 
     `mklink /D /J "P:\pr\PRA3\" "[PRA3 PROJECT FOLDER]\serverAddons\PRA3"`
