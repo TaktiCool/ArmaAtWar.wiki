@@ -92,11 +92,13 @@ The closing brace MUST be on the next line after the body.
 
 #### 9.1 if, else
 An `if` structure looks like the following.
-`if (expression) then {
+```
+if (expression) then {
     // if body
 } else {
     // else body
-};`
+};
+```
 
 ### 10. Macros
 
