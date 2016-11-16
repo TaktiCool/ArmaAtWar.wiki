@@ -67,6 +67,8 @@ Example: `PREFIX_Module_variableName`
 
 _For PRA3 this is done automatically with the GVAR macro._  
 
+Global variables SHOULD NOT be used to pass along information from one function to another. Use arguments instead.
+
 #### 5.2 Private Variables
 All private variables MUST start with a single underscore.  
 The first occurrence in a file SHOULD be preceded by the `private` command. Exceptions are recursive functions.
@@ -91,12 +93,25 @@ The structure body MUST be indented once.
 The closing brace MUST be on the next line after the body.
 
 #### 9.1 if, else
-An `if` structure looks like the following.
+An `if` structure looks like the following. Note the placement of parentheses, spaces and brace; and that `else` is on the same line as the closing brace from the earlier body.
+
 ```
 if (expression) then {
     // if body
 } else {
     // else body
+};
+```
+
+#### 9.2 switch, case
+A `switch` structure looks like the following. The `case` statement MUST be indented once from `switch`, and the `break` keyword (or the terminating keyword) MUIST be indented at the same level as the `case` body.
+
+```
+switch (variable) do {
+    case 0: { hint "First case"; };
+    case 1;
+    case 2: { hint "Case for 1 and 2"; };
+    default { hint "Default case"; };
 };
 ```
 
