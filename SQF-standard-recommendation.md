@@ -73,6 +73,31 @@ The first occurrence in a file SHOULD be preceded by the `private` command. Exce
 
 ### 6. Functions
 
-### 7. Control Structures
+#### 6.1 Header
 
-### 8. Conclusion
+#### 6.2 Arguments
+
+### 7. Operators
+Every operator MUST be encapsulated in spaces.
+
+### 8. Loops
+
+
+### 9. Control Structures
+There MUST be one space after the control stucture keyword.
+There MUST NOT be a space after the opening parenthesis/braces.
+There MUST NOT be a space before the closing parenthesis/braces.
+The structure body MUST be indented once.
+The closing brace MUST be on the next line after the body.
+
+#### 9.1 if, else
+An `if` structure looks like the following.
+`if (expression) then {
+    // if body
+} else {
+    // else body
+};`
+
+### 10. Macros
+
+### 11. Conclusion
