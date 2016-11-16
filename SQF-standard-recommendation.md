@@ -104,14 +104,27 @@ if (expression) then {
 ```
 
 #### 9.2 switch, case
-A `switch` structure looks like the following. The `case` statement MUST be indented once from `switch`, and the `break` keyword (or the terminating keyword) MUIST be indented at the same level as the `case` body.
+A `switch` structure looks like the following.
+The `case` statement MUST be indented once from `switch`.
 
 ```
 switch (variable) do {
-    case 0: { hint "First case"; };
+    case 0: {
+        hint "First case";
+    };
     case 1;
-    case 2: { hint "Case for 1 and 2"; };
-    default { hint "Default case"; };
+    case 2: {
+        hint "Case for 1 and 2";
+    };
+    default {
+        hint "Default case";
+    };
+};
+```
+
+#### 9.3 while
+```
+while {} do {
 };
 ```
 
