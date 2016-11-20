@@ -1,11 +1,13 @@
 ##Schedule
 
-**Playtest** - 12.11.16
+
+**Iteration 0.15** - 03.12.16
 ***
-**Codefreeze** - 17.11.16
+**Playtest** - 10.12.16
 ***
-**Iteration 0.14** - 19.11.16
+**Iteration 0.16 (Bescherung)** - 24.12.16
 ***
+
 
 
 
