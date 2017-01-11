@@ -1,10 +1,7 @@
-## PRA3 Team
-
-### Management & Public Relations
-Bluedrake42 - Project Manager
+## AAW Team
 
 ###Development Team
-Hoegnison - Development Lead
+Hoegnison - Project Lead
 
 jokoho482 - Scripting, Performance 
 
@@ -16,11 +13,11 @@ Raven     - Scripting
 
 Mitsu     - UI Design, Public Relations
 
+Ribbon    - Public Relations
+
 ###QA
 undead    - QA Tester
 
 Montie    - QA Tester
 
 TomNedry - QA Tester
-
-pchelka - QA Tester
