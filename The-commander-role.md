@@ -1,6 +1,6 @@
 # Commander role
 
-This document is the first iteration of the commander design. It is open to discuss and the input of the team as well as the opinions of any stakeholder is very much appreciated. The commander is a feature that will make PRA3 outstanding and different from other game modes so it´s design and implementation is an important part of the development process.
+This document is the first iteration of the commander design. It is open to discuss and the input of the team as well as the opinions of any stakeholder is very much appreciated. The commander is a feature that will make AAW outstanding and different from other game modes so it´s design and implementation is an important part of the development process.
 
 
 ## What is the commander?
