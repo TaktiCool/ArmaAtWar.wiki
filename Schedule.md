@@ -1,13 +1,13 @@
 ##Schedule
 
 
-**Iteration 0.15** - 03.12.16
+**Iteration 0.15** - TBA
 ***
-**Code Freeze** - 04.12.16
+**Code Freeze** - TBA
 ***
-**Playtest** - 10.12.16
+**Playtest** - TBA
 ***
-**Iteration 0.16 (Bescherung)** - 24.12.16
+**Iteration 0.16 (Bescherung)** - TBA
 ***
 
 
