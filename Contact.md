@@ -1,3 +1,3 @@
 **Discord:**
 
-http://discord.me/pra3
+http://discord.me/atwar-mod
