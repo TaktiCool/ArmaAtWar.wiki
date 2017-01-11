@@ -1,8 +1,8 @@
-## Setup a PRA3 server
+## Setup a AAW server
 
 * Server requires a basic configuration. How to configure a standard ArmA3 server:
 [BI Wiki](https://community.bistudio.com/wiki/server.cfg)
 
-* Add _@CLib_ and _@PRA3_ folders to the ArmA3 server directory and add following start parameters to the server.exe: `-serverMods=@CLib;@PRA3;`
+* Add _@CLib_ and _@AAW_ folders to the ArmA3 server directory and add following start parameters to the server.exe: `-serverMods=@CLib;@AAW;`
 
-* Add the PRA3 missions to the _mpmissions_ folder in the server directory and start the server. 
+* Add the AAW missions to the _mpmissions_ folder in the server directory and start the server. 
