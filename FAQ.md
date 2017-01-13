@@ -6,7 +6,7 @@ Only PvP so far.
 
 The base mod will deliver AAS game modes for Stratis, Altis and Tanoa. Multiple for each island to be exact.
 
-**How to play PRA3?**
+**How to play AAW?**
 
 As of now, we're still half way through development, that's why public servers are not available yet. You can join our closed playtest on our Discord: https://discord.gg/vsCgWw5
 
