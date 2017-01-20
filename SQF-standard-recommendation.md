@@ -65,7 +65,7 @@ Global variables MUST NOT contain the `fnc` prefix if the value is not callable 
 
 Example: `PREFIX_Module_variableName`
 
-_For PRA3 this is done automatically with the GVAR macro._  
+_For AAW this is done automatically with the GVAR macro._  
 
 Global variables SHOULD NOT be used to pass along information from one function to another. Use arguments instead.
 
