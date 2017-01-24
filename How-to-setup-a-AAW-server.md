@@ -1,4 +1,4 @@
-## Setup an AAW server
+## Setup a AAW server
 
 * Server requires a basic configuration. How to configure a standard ArmA3 server:
 [BI Wiki](https://community.bistudio.com/wiki/server.cfg)
