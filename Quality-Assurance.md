@@ -2,7 +2,7 @@
 ### Basic daily QA- Processes
 
 The work of the Quality Assurance (QA in short) at the AAW project is based on the project management workflow of the development process.  
-In short the development is based on agile software development methods. There are sprints of different length. 
+In short the development is based on agile software development methods. There are sprints of different length which end in a so called milestone. 
  
 The Github Repository is extended by a tool named ZenHub. It gives the Github the agile touch.  
 The AAW project decided to use the following ZenHub-states, called Pipelines:  
