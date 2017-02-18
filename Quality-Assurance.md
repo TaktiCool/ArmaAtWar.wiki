@@ -64,10 +64,10 @@ _!branch ArmaAtWar VisualLanguageUpdate_
 * After amongst others you get the message `Command branch complete` you can verify the branch of the server by typing  _!branch ArmaAtWar_
 
 * QA is now free to test everything in this branch on the testserver.
-* After testing don't forget to set the testserver back to the master branch.
-_!branch ArmaAtWar master_
-After the Bot has completed his task check the branch with
-_!branch ArmaAtWar_
+* After testing don't forget to set the testserver back to the master branch.  
+_!branch ArmaAtWar master_  
+After the Bot has completed his task check the branch with  
+_!branch ArmaAtWar_  
 
 
 This is a first version of the QA-Wiki and can change or extend in time...
