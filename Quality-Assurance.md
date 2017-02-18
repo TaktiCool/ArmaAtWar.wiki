@@ -47,7 +47,9 @@ So if one e.g. wants to review the branch which includes a new visual language w
 * Get in the Discord Server to the channel #ci_controll_room
 * Type in the command  _!branches ArmaAtWar_
 * You get a list of the current existing branches like
+
 `
+
 [20:29:40.421] Running command: branches
 
 [20:29:40.423] Available branches:
