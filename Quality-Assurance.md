@@ -48,9 +48,7 @@ So if one e.g. wants to review the branch which includes a new visual language w
 * Type in the command  _!branches ArmaAtWar_
 * You get a list of the current existing branches like
 
-`
-
-[20:29:40.421] Running command: branches
+`[20:29:40.421] Running command: branches
 
 [20:29:40.423] Available branches:
 
@@ -64,8 +62,7 @@ So if one e.g. wants to review the branch which includes a new visual language w
 
 [20:29:40.457] VisualLanguageUpdate*
 
-[20:29:40.457] Command branches complete
-`
+[20:29:40.457] Command branches complete`
 
 * To actually change the branch of the arma testserver to the branch "VisualLanguageUpdate" set the following command:
 _!branch ArmaAtWar VisualLanguageUpdate_
