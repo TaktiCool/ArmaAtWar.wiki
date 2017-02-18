@@ -23,8 +23,9 @@ To assume the priority of an issue there are several attributes to meassure this
 * Part of Epic issue: Epic issues are very important issues that normaly consist of other issues. For example you make an Epic issue for a whole new logistic system then you need an (sub-) issue for the handling of crates. This issue should be tested in time and thoroughly by QA if the Epic issue is an important feature for the whole project.  
 
 If an issue is finaly tested the QA can decide in which pipeline the issue has to be moved:  
-* To-Do  
-* Done  
+* To-Do - if the issue is not solved  
+* Done - if the issue is done  
+  
 Normaly the QA can also decide to close the issue if it was a minor bugfix and the bug is 100% gone.  
 
 
