@@ -33,7 +33,7 @@ Normaly the QA can also decide to close the issue if it was a minor bugfix and t
 ### Advanced QA- Processes  
 
 According to this document  
-    [AAW - Release Process](https://github.com/TaktiCool/ArmaAtWar/wiki/Release-Process)
+    [AAW - Release Process](https://github.com/TaktiCool/ArmaAtWar/wiki/Release-Process)  
 there are different branches used for development.  
 If any issue at another branch has to be tested the QA needs the possibility to change the branch of the Arma3 Testserver. To achieve this there exists a Discord-Bot on a Discord-Server which accepts the following commands:
 _list, restart, build, branch, branches, clear_
