@@ -1,10 +1,10 @@
 
 ### Basic daily QA- Processes
 
-The work of the Quality Assurance (QA in short) at the AAW project is based on the project management workflow of the development process.
-In short the development is based on agile software development methods. There are sprints of different length.
-The Github Repository is extended by a tool named ZenHub. It gives the Github the agile touch.
-The AAW project decided to use the following ZenHub-states, called Pipelines:
+The work of the Quality Assurance (QA in short) at the AAW project is based on the project management workflow of the development process.  
+In short the development is based on agile software development methods. There are sprints of different length.  
+The Github Repository is extended by a tool named ZenHub. It gives the Github the agile touch.  
+The AAW project decided to use the following ZenHub-states, called Pipelines:  
 * New Issues
 * Backlog
 * To Do
@@ -14,24 +14,24 @@ The AAW project decided to use the following ZenHub-states, called Pipelines:
 * Closed
 
 Basically the QA greps all issues that were pulled in the "QA - Need Testing" pipeline and tests if the bugs are fixed or the feature is usable without flaws. To achieve this it can be usefull to meat up with either other QA-Members or even the developers if issues have to be clarified or if more men are needed to test the issue.
-Additionaly the QA can focus an issue at a playtest, to test a bugfix for which many players are needed (e.g. performance isssues). But that is normaly done together with the developers.
+Additionaly the QA can focus an issue at a playtest, to test a bugfix for which many players are needed (e.g. performance isssues). But that is normaly done together with the developers.  
 
-To assume the priority of an issue there are several attributes to meassure this:
-* The labels: e.g. bug, critical bug, Super Anal, ...
-* The milestone: For example: When the bug is normal but it is shortly before a code freeze of a critical milestone or playtest. Then the bugfix should be tested instantly.
-* Part of Epic issue: Epic issues are very important issues that normaly consist of other issues. For example you make an Epic issue for a whole new logistic system then you need an (sub-) issue for the handling of crates. This issue should be tested in time and thoroughly by QA if the Epic issue is an important feature for the whole project.
+To assume the priority of an issue there are several attributes to meassure this:  
+* The labels: e.g. bug, critical bug, Super Anal, ...  
+* The milestone: For example: When the bug is normal but it is shortly before a code freeze of a critical milestone or playtest. Then the bugfix should be tested instantly.  
+* Part of Epic issue: Epic issues are very important issues that normaly consist of other issues. For example you make an Epic issue for a whole new logistic system then you need an (sub-) issue for the handling of crates. This issue should be tested in time and thoroughly by QA if the Epic issue is an important feature for the whole project.  
 
-If an issue is finaly tested the QA can decide in which pipeline the issue has to be moved:
-* To-Do
-* Done
-Normaly the QA can also decide to close the issue if it was a minor bugfix and the bug is 100% gone.
+If an issue is finaly tested the QA can decide in which pipeline the issue has to be moved:  
+* To-Do  
+* Done  
+Normaly the QA can also decide to close the issue if it was a minor bugfix and the bug is 100% gone.  
 
 
-### Advanced QA- Processes
+### Advanced QA- Processes  
 
-According to this document
-[AAW - Release Process](https://github.com/TaktiCool/ArmaAtWar/wiki/Release-Process)
-there are different branches used for development.
+According to this document  
+    [AAW - Release Process](https://github.com/TaktiCool/ArmaAtWar/wiki/Release-Process)
+there are different branches used for development.  
 If any issue at another branch has to be tested the QA needs the possibility to change the branch of the Arma3 Testserver. To achieve this there exists a Discord-Bot on a Discord-Server which accepts the following commands:
 _list, restart, build, branch, branches, clear_
 
