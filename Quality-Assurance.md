@@ -54,7 +54,6 @@ So if one e.g. wants to review the branch which includes a new visual language w
 `[20:29:40.457] master  `  
 `[20:29:40.457] PreRelease*  `  
 `[20:29:40.457] release*  `  
-`[20:29:40.457] SettingFrameworkPort*  `  
 `[20:29:40.457] VisualLanguageUpdate*  `  
 `[20:29:40.457] Command branches complete  `  
 
