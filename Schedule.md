@@ -1,14 +1,18 @@
 ##Schedule
 
 
-**Iteration 0.18** - 12.03.17
+**Iteration 0.2** - 06.05.17
 ***
-**Code Freeze** - 13.03.17
+**Code Freeze** - 07.05.17
 ***
-**Playtest** - 18.03.17
+**Playtest** - 13.05.17
 ***
-
-
+**Iteration 0.19** - 27.05.17
+***
+**Code Freeze** - 28.05.17
+***
+**Playtest** - 03.06.17
+***
 
 
 
