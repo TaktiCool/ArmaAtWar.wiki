@@ -73,7 +73,7 @@ Global variables SHOULD NOT be used to pass along information from one function 
 All private variables MUST start with a single underscore.  
 The first occurrence in a file SHOULD be preceded by the `private` command. Exceptions are recursive functions.
 
-To make the code as readable as possible, try to use self-explanatory variable names and avoid using single character variable names.
+All private variables SHOULD use self-explanatory names and SHOULD NOT use single character names
 
 Example: `_velocity` instead of `_v`
 
