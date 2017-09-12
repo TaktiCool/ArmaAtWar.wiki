@@ -22,7 +22,7 @@ All folders SHOULD be named in `StudlyCaps`.
 ### 3. Files
 All files SHOULD be named in `camelCase`.  
 All files MUST use the Unix LF (linefeed) line ending.  
-All files MUST end with an single line, containing only a single newline (LF) character.  
+All files MUST end with a single line, containing only a single newline (LF) character.  
 
 #### 3.1 Character Encoding
 SQF code MUST use only UTF-8 without BOM.  
@@ -52,8 +52,8 @@ Line comments MUST use `//` characters followed by a single space.
 
 #### 4.2 Block comments
 Use block comments for formal documentations such as file headers.  
-Block comments MUST start in a new line with `/*` followed by a a single newline (LF) character.  
-Block comments MUST endin a new line with ` */` followed by a a single newline (LF) character.  
+Block comments MUST start in a new line with `/*` followed by a single newline (LF) character.  
+Block comments MUST end in a new line with ` */` followed by a single newline (LF) character.  
 Each line inside a block comment MUST start with ` *`.
 
 ### 5. Variables
@@ -73,6 +73,10 @@ Global variables SHOULD NOT be used to pass along information from one function 
 All private variables MUST start with a single underscore.  
 The first occurrence in a file SHOULD be preceded by the `private` command. Exceptions are recursive functions.
 
+To make the code as readable as possible, try to use self-explanatory variable names and avoid using single character variable names.
+
+Example: `_velocity` instead of `_v`
+
 ### 6. Functions
 
 #### 6.1 Header
@@ -86,7 +90,7 @@ Every operator MUST be encapsulated in spaces.
 
 
 ### 9. Control Structures
-There MUST be one space after the control stucture keyword.
+There MUST be one space after the control structure keyword.
 There MUST NOT be a space after the opening parenthesis/braces.
 There MUST NOT be a space before the closing parenthesis/braces.
 The structure body MUST be indented once.
